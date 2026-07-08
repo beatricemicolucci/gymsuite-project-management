@@ -34,8 +34,7 @@ Il documento `GymSuite_Project_Management.pdf` descrive l'intero processo di ges
 
 La cartella `docs` contiene gli allegati utilizzati durante la pianificazione del progetto:
 
-- **Requirements Breakdown Structure (RBS)** realizzata con Lucidchart  
-  https://lucid.app/lucidchart/ff59887e-36f3-4b6b-9412-d46b62996837/edit?viewport_loc=694%2C-604%2C9080%2C4172%2C0_0&invitationId=inv_5ae7ee47-feb5-4606-8820-c7bca5fe9759
+- **Requirements Breakdown Structure (RBS)** realizzata con Lucidchart.
 
 - **Work Breakdown Structure (WBS)** realizzata con Lucidchart.
 
